@@ -1,0 +1,50 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Black Cat</title>
+  <link rel="stylesheet" href="./style.scss">
+</head>
+<body>
+  <div class="screen screen__title">
+    <h1>Black Cat Missing</h1>
+    <button onclick="startGame()">Pss pss pss</button>
+  </div>
+  <div class="screen screen__level">
+    <div class="terrain">
+      <div class="terrain__row">
+        <div class="terrain__tile terrain__tile--start"></div>
+      </div>
+      <div class="terrain__row">
+        <div class="terrain__tile terrain__tile--red"></div>
+        <div class="terrain__tile terrain__tile--green"></div>
+        <div class="terrain__tile terrain__tile--yellow"></div>
+        <div class="terrain__tile terrain__tile--blue"></div>
+        <div class="terrain__tile terrain__tile--blue"></div>
+      </div>
+      <div class="terrain__row">
+        <div class="terrain__tile terrain__tile--red"></div>
+        <div class="terrain__tile terrain__tile--yellow"></div>
+        <div class="terrain__tile terrain__tile--blue"></div>
+      </div>
+    </div>
+    <div class="terrain__row terrain__row--current">
+      <button class="terrain-offset-button" onclick="offsetCurrentRow(-1)">⟵</button>
+      <div class="terrain__tile terrain__tile--red"></div>
+      <div class="terrain__tile terrain__tile--green"></div>
+      <div class="terrain__tile terrain__tile--yellow"></div>
+      <div class="terrain__tile terrain__tile--blue"></div>
+      <button class="terrain-offset-button" onclick="offsetCurrentRow(1)">⟶</button>
+    </div>
+    <div class="terrain__picker">
+      <div class="terrain__picker__options">
+        <div class="terrain__tile terrain__tile--red terrain__tile--selectable"></div>
+        <div class="terrain__tile terrain__tile--green terrain__tile--selectable"></div>
+        <div class="terrain__tile terrain__tile--red terrain__tile--selectable"></div>
+        <div class="terrain__tile terrain__tile--blue terrain__tile--selectable"></div>
+      </div>
+    </div>
+  </div>
+  <script src="./main.js"></script>
+</body>
+</html>
