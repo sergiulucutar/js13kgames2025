@@ -17,34 +17,31 @@
       </div>
       <div class="terrain__row">
         <div class="terrain__tile terrain__tile--red"></div>
-        <div class="terrain__tile terrain__tile--green"></div>
+        <div class="terrain__tile terrain__tile--green">
+          <span class="storm">STORM</span>
+        </div>
         <div class="terrain__tile terrain__tile--yellow"></div>
         <div class="terrain__tile terrain__tile--blue"></div>
-        <div class="terrain__tile terrain__tile--blue"></div>
-      </div>
-      <div class="terrain__row">
-        <div class="terrain__tile terrain__tile--red"></div>
-        <div class="terrain__tile terrain__tile--yellow"></div>
         <div class="terrain__tile terrain__tile--blue"></div>
       </div>
     </div>
+    <button class="terrain-offset-button terrain-attach-button" onclick="commitTerrain()">⬆</button>
     <div class="terrain__row terrain__row--current">
       <button class="terrain-offset-button" onclick="offsetCurrentRow(-1)">⟵</button>
-      <div class="terrain__tile terrain__tile--red"></div>
-      <div class="terrain__tile terrain__tile--green"></div>
-      <div class="terrain__tile terrain__tile--yellow"></div>
-      <div class="terrain__tile terrain__tile--blue"></div>
+      <div class="terrain__row">
+      </div>
       <button class="terrain-offset-button" onclick="offsetCurrentRow(1)">⟶</button>
     </div>
     <div class="terrain__picker">
       <div class="terrain__picker__options">
-        <div class="terrain__tile terrain__tile--red terrain__tile--selectable"></div>
-        <div class="terrain__tile terrain__tile--green terrain__tile--selectable"></div>
-        <div class="terrain__tile terrain__tile--red terrain__tile--selectable"></div>
-        <div class="terrain__tile terrain__tile--blue terrain__tile--selectable"></div>
       </div>
     </div>
   </div>
-  <script src="./main.js"></script>
+  <div class="player">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+  <script src="./main.js" type="module"></script>
 </body>
 </html>
